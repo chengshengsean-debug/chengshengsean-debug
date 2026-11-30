@@ -4,7 +4,7 @@
 
 用数据回答业务问题，用大模型搭出能落地的应用。城乡规划本科背景，擅长把空间与业务视角带进数据分析。
 
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?logo=postgresql&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white) ![scikit--learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white) ![statsmodels](https://img.shields.io/badge/statsmodels-4051B5) ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?logo=langchain&logoColor=white) ![MCP](https://img.shields.io/badge/MCP-000000) ![Milvus](https://img.shields.io/badge/Milvus-00A1EA?logo=milvus&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?logo=flask&logoColor=white) ![Vue.js](https://img.shields.io/badge/Vue_3-4FC08D?logo=vuedotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?logo=postgresql&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white) ![statsmodels](https://img.shields.io/badge/statsmodels-4051B5) ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?logo=langchain&logoColor=white) ![MCP](https://img.shields.io/badge/MCP-000000) ![Milvus](https://img.shields.io/badge/Milvus-00A1EA?logo=milvus&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?logo=flask&logoColor=white) ![Vue.js](https://img.shields.io/badge/Vue_3-4FC08D?logo=vuedotjs&logoColor=white)
 
 ### 📌 代表项目
 
@@ -21,6 +21,6 @@
 - **安徽建筑大学 · 城乡规划 本科**
 
 ### 📫 联系方式
-📧 chengsheng.sean@gmail.com · 🔎 正在寻找 **数据分析 / AI 应用开发** 相关岗位（2027 年回国，意向南京、镇江及周边）
+📧 chengsheng.sean@gmail.com · 🔎 正在寻找 **数据分析 / AI 应用开发** 相关岗位（2027 年回国）
 
 <sub>English: MSc Data Science student at the University of Leeds, ex-China Telecom AI data-analysis intern. Looking for data analyst / AI application engineer roles in China from 2027. The four projects above are documented in English and Chinese.</sub>
