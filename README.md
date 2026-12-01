@@ -24,4 +24,4 @@
 ### 📫 联系方式
 📧 chengsheng.sean@gmail.com · 🔎 正在寻找 **数据分析 / AI 应用开发** 相关岗位（2027 年回国）
 
-<sub>English: MSc Data Science student at the University of Leeds, ex-China Telecom AI data-analysis intern. Looking for data analyst / AI application engineer roles in China from 2027. The four projects above are documented in English and Chinese.</sub>
+<sub>English: MSc Data Science student at the University of Leeds, ex-China Telecom AI data-analysis intern. Looking for data analyst / AI application engineer roles in China from 2027. The five projects above are documented in English and Chinese.</sub>
