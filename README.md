@@ -34,7 +34,7 @@
 | [Cookie Cats A/B 实验](https://github.com/chengshengsean-debug/cookie-cats-ab-test) · [Demo](https://chengshengsean-debug.github.io/demos/ab-test/) | 9 万玩家关卡门槛实验：SRM、z 检验 + Newcombe CI、Bootstrap、Mann-Whitney U、功效 / MDE | 7 日留存下降 0.82pp（p = 0.002），建议不上线 | SciPy · statsmodels |
 | [车险理赔概率预测](https://github.com/chengshengsean-debug/insurance-claim-prediction) | 59.5 万保单、正负比 1:26 的不平衡分类；折内目标编码，10 折 XGBoost 与概率校准 | 识别「先 SMOTE 后交叉验证」泄露，留出集 AUC 0.627；风险最高 10% 理赔率为均值 2.0 倍 | XGBoost · scikit-learn |
 | [Yelp 平台多维数据分析](https://github.com/chengshengsean-debug/yelp-review-analytics) | 526 万条评论分块读取，从供给、内容、用户、时间、单店口碑五个维度分析 | 前 10% 用户贡献 68% 评论；修复 elite 字段导致的分组颠倒 | pandas · NLTK · folium |
-| [重庆岸线生态敏感性](https://github.com/chengshengsean-debug/chongqing-shoreline-sensitivity) | 本科 ArcGIS 研究的 Python 复现：7 因子 AHP 栅格叠加 + 300 次权重扰动 | 平均像元稳定度 0.76；因子方向修正后 83% 像元改变等级 | GeoPandas · Rasterio |
+| [重庆岸线生态敏感性](https://github.com/chengshengsean-debug/chongqing-shoreline-sensitivity) | Python 栅格建模：7 因子 AHP 加权叠加 + 300 次权重扰动 | 平均像元稳定度 0.76；因子方向修正后 83% 像元改变等级 | GeoPandas · Rasterio |
 
 ### 🛠 技术栈
 
